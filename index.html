@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p>Discover the weather around you</p>
+        </header>
+
+        <div class="search-section">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div class="weather-card" id="weatherCard">
+
+            <h2 id="cityName">Search for a city</h2>
+            <p id="date"></p>
+
+            <div class="weather-icon" id="weatherIcon">🌤️</div>
+
+            <h1 id="temperature">--°C</h1>
+            <p id="description">Weather information will appear here</p>
+
+            <div class="weather-details">
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <h3 id="humidity">--%</h3>
+                    <p>Humidity</p>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <h3 id="wind">-- km/h</h3>
+                    <p>Wind Speed</p>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <h3 id="feelsLike">--°C</h3>
+                    <p>Feels Like</p>
+                </div>
+
+            </div>
+        </div>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
